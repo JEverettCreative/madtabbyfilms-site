@@ -1,0 +1,16 @@
+# Internal working docs — not for the deployed site
+INSTRUCTIONS.md
+PROJECT.md
+MVP-PLAN.md
+FOOTAGE-LOG.md
+TRIAGE-*.md
+DEPLOYMENT-LOG.md
+
+# Internal folders
+Marketing Outreach Prospects/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

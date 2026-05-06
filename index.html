@@ -30,10 +30,11 @@ nav ul a:hover{color:#fff}
 /* HERO */
 #home{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(160deg,#0a0a0a 0%,#1a0a0a 40%,#0a0a0a 100%);position:relative;overflow:hidden}
 #home::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(196,30,30,.12) 0%,transparent 70%)}
-.hero-content{position:relative;z-index:1;padding:0 24px}
-.hero-content h1{font-size:clamp(2.8rem,8vw,5.5rem);color:#fff;line-height:1;margin-bottom:16px;letter-spacing:.06em}
-.hero-content h1 span{color:var(--red)}
-.hero-content p.tagline{font-size:clamp(1rem,2.5vw,1.3rem);color:var(--gray);font-weight:300;margin-bottom:40px}
+.hero-content{position:relative;z-index:1;padding:0 24px;max-width:720px}
+.hero-logo-wrap{margin:0 auto 24px;line-height:0;font-size:0}
+.hero-logo{max-width:min(560px,85vw);width:100%;height:auto;display:block;margin:0 auto;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.03)}
+.hero-content p.tagline{font-size:clamp(1rem,2.4vw,1.25rem);color:#bbb;font-weight:300;margin-bottom:14px;letter-spacing:.01em}
+.hero-content p.proof{font-size:.78rem;color:#666;font-weight:500;margin-bottom:36px;text-transform:uppercase;letter-spacing:.12em}
 .hero-content .cta{display:inline-block;padding:14px 36px;border:2px solid var(--red);color:#fff;font-weight:600;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;transition:all .25s}
 .hero-content .cta:hover{background:var(--red);color:#fff}
 
@@ -60,6 +61,9 @@ section{padding:100px 0}
 .bio h3{font-size:1.1rem;color:#fff;margin-bottom:4px}
 .bio .role{color:var(--red);font-size:.82rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:16px;display:block}
 .bio p{font-size:.9rem;color:#aaa;line-height:1.7}
+.bio-link{margin-top:14px}
+.bio-link a{font-size:.78rem;color:var(--red);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.bio-link a:hover{color:#e63636}
 /* Bio headshot placeholder — Replace with actual headshots */
 .bio-photo{float:right;width:100px;height:100px;background:#222;border:1px solid #333;border-radius:6px;margin:0 0 12px 16px;display:flex;align-items:center;justify-content:center;color:#555;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.4rem;flex-shrink:0}
 
@@ -137,9 +141,10 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
 <!-- HERO -->
 <section id="home">
   <div class="hero-content">
-    <h1>MAD <span>TABBY</span> FILMS</h1>
+    <h1 class="hero-logo-wrap"><img src="assets/logos/logo-full-dark.jpg" alt="Mad Tabby Films" class="hero-logo"></h1>
     <p class="tagline">Cinematic storytelling for brands and screens.</p>
-    <a href="#portfolio" class="cta">View Our Work</a>
+    <p class="proof">Trusted by KnowBe4 and a roster of Nashville-based brands and filmmakers.</p>
+    <a href="#contact" class="cta">Start a Project</a>
   </div>
 </section>
 
@@ -181,6 +186,7 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
         <h3>Jonathan Everett</h3>
         <span class="role">CEO & Creative Director</span>
         <p>Actor turned writer-director with over a decade in Nashville's film scene. Started in front of the camera before moving behind it, bringing a performer's instinct for story and character to every project. His work spans psychological thrillers, horror, comedy, and high-end corporate video — always with a cinematic edge. When he's not on set, he's probably writing his next script or figuring out how to light something dramatically.</p>
+        <p class="bio-link"><a href="https://www.imdb.com/name/nm5342462/" target="_blank" rel="noopener">View IMDb profile →</a></p>
       </div>
       <div class="bio">
         <!-- Replace with actual headshot -->
@@ -205,15 +211,10 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
         <h4>Narrative / Cinematic</h4>
         <p>Films, music videos, creative work</p>
       </div>
-      <div class="cat-tab" onclick="showCategory('corporate')">
-        <i class="fas fa-building"></i>
-        <h4>Corporate</h4>
-        <p>Training, internal comms, corporate video</p>
-      </div>
       <div class="cat-tab" onclick="showCategory('commercial')">
         <i class="fas fa-bullhorn"></i>
-        <h4>Commercial / Industrial</h4>
-        <p>Ads, product videos, promotional</p>
+        <h4>Commercial / Corporate</h4>
+        <p>Industrial, commercial, branded content</p>
       </div>
     </div>
 
@@ -227,19 +228,12 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
       </div>
     </div>
 
-    <div class="portfolio-section" id="cat-corporate">
-      <div class="portfolio-grid">
-        <div class="portfolio-card"><div class="overlay"><div><h4>KB4 Industrial Series</h4><div class="tag">Corporate Video</div></div></div></div>
-        <div class="portfolio-card"><div class="overlay"><div><h4>Corporate Training Series</h4><div class="tag">Training</div></div></div></div>
-        <div class="portfolio-card"><div class="overlay"><div><h4>Internal Communications Reel</h4><div class="tag">Internal Comms</div></div></div></div>
-      </div>
-    </div>
-
     <div class="portfolio-section" id="cat-commercial">
       <div class="portfolio-grid">
-        <div class="portfolio-card"><div class="overlay"><div><h4>Bellevue Spice Co.</h4><div class="tag">Commercial</div></div></div></div>
-        <div class="portfolio-card"><div class="overlay"><div><h4>Product Launch Spot</h4><div class="tag">Promotional</div></div></div></div>
-        <div class="portfolio-card"><div class="overlay"><div><h4>Brand Anthem</h4><div class="tag">Advertising</div></div></div></div>
+        <div class="portfolio-card"><div class="overlay"><div><h4>Bellevue Spice Co.</h4><div class="tag">Spec Commercial</div></div></div></div>
+        <div class="portfolio-card"><div class="overlay"><div><h4>Industrial Series — KB4</h4><div class="tag">Industrial</div></div></div></div>
+        <div class="portfolio-card"><div class="overlay"><div><h4>Athletic Series</h4><div class="tag">Industrial</div></div></div></div>
+        <div class="portfolio-card"><div class="overlay"><div><h4>Interview Series</h4><div class="tag">Branded Content</div></div></div></div>
       </div>
     </div>
   </div>
@@ -269,10 +263,12 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
     <h2 class="section-title">Get In <span>Touch</span></h2>
     <div class="divider"></div>
     <div class="contact-wrap">
-      <form class="contact-form" onsubmit="return false">
-        <input type="text" placeholder="Your Name">
-        <input type="email" placeholder="Your Email">
-        <textarea placeholder="Tell us about your project..."></textarea>
+      <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?submitted=true">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="position:absolute;left:-9999px"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Tell us about your project..." required></textarea>
         <button type="submit">Send Message</button>
       </form>
       <div class="contact-info">
@@ -281,28 +277,10 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
         <a href="mailto:madtabbyfilms@gmail.com" class="email">madtabbyfilms@gmail.com</a>
         <div class="social-links">
           <p style="color:var(--gray);font-size:.82rem;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em">Find us on</p>
-          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" title="IMDb Pro"><i class="fab fa-imdb"></i></a>
+          <a href="https://www.instagram.com/madtabbyfilmsllc/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.imdb.com/search/title/?companies=co0639673&sort=release_date,desc" target="_blank" rel="noopener" title="IMDb"><i class="fab fa-imdb"></i></a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- AWARDS / RECOGNITION -->
-<section style="padding:60px 0;border-top:1px solid #1a1a1a">
-  <div class="container" style="text-align:center">
-    <h2 class="section-title" style="font-size:1.2rem;margin-bottom:8px">Recognition & <span>Selections</span></h2>
-    <div class="divider" style="margin:8px auto 32px"></div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px 36px;max-width:800px;margin:0 auto">
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🏆 Nashville Film Festival — Official Selection</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🎬 48 Hour Film Project — Best Film</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🏅 Indie Memphis — Honorable Mention</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🎭 Nashville Scene — Best Local Production</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">📽️ Screencraft — Semifinalist</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🌟 Austin Film Festival — Quarter-Finalist</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">🎥 TN Film Commission — Featured Producer</span>
-      <span style="color:#666;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;padding:8px 0">📜 ISA — Top 25 Screenplay</span>
     </div>
   </div>
 </section>
@@ -311,8 +289,8 @@ footer .social-links a{width:36px;height:36px;font-size:.9rem}
   <div class="container">
     <p>&copy; 2026 Mad Tabby Films. All rights reserved.</p>
     <div class="social-links">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #333;border-radius:50%;color:var(--gray);font-size:.9rem;margin-right:12px"><i class="fab fa-instagram"></i></span>
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #333;border-radius:50%;color:var(--gray);font-size:.9rem"><i class="fab fa-imdb"></i></span>
+      <a href="https://www.instagram.com/madtabbyfilmsllc/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.imdb.com/search/title/?companies=co0639673&sort=release_date,desc" target="_blank" rel="noopener" title="IMDb"><i class="fab fa-imdb"></i></a>
     </div>
   </div>
 </footer>
