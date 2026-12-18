@@ -14,3 +14,6 @@ Marketing Outreach Prospects/
 Thumbs.db
 *.swp
 *~
+
+# Files Claude sends in chat
+Claude outputs/

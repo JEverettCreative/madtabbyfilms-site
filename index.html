@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mad Tabby Films — Cinematic Standards. Boutique Attention.</title>
-<meta name="description" content="Mad Tabby Films is a Nashville-based production company. Cinematic standards. Boutique attention. Narrative, commercial, corporate, and voice-over work.">
+<meta name="description" content="Mad Tabby Films is a Nashville-based production company. Cinematic standards. Boutique attention. Narrative, commercial, corporate, e-learning, animation, and voice-over work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -28,8 +28,13 @@
 
 <!-- HERO -->
 <section id="home">
+  <!-- HERO VIDEO: when the loop is cut, save it to assets/video/hero-loop.mp4 and uncomment.
+  <video class="hero-video" autoplay muted loop playsinline preload="auto">
+    <source src="assets/video/hero-loop.mp4" type="video/mp4">
+  </video>
+  -->
   <div class="hero-content">
-    <h1 class="hero-logo-wrap"><img src="assets/logos/logo-wordmark-transparent.png" alt="Mad Tabby Films" class="hero-logo"></h1>
+    <h1 class="hero-logo-wrap"><img src="assets/logos/logo-wordmark-trimmed.png" alt="Mad Tabby Films" class="hero-logo"></h1>
     <p class="tagline">Cinematic standards. Boutique attention.</p>
     <a href="#what-we-do" class="cta">See Our Work</a>
   </div>
@@ -40,7 +45,7 @@
   <div class="container">
     <h2 class="section-title">What We <span>Do</span></h2>
     <div class="divider"></div>
-    <p class="section-sub">Three lanes of work. Same standards across all of them.</p>
+    <p class="section-sub">Four lanes of work. Same standards across all of them.</p>
     <div class="work-grid">
       <a href="narrative.html" class="work-card">
         <i class="fas fa-film"></i>
@@ -54,12 +59,18 @@
         <p>Industrial, commercial, and branded content. Cinematic craft applied to brand work.</p>
         <span class="arrow">View Work →</span>
       </a>
-      <a href="voice-over.html" class="work-card">
+      <!-- Page built, not linked yet: elearning-animation.html -->
+      <div class="work-card static">
+        <i class="fas fa-shapes"></i>
+        <h3>E-Learning / Animation</h3>
+        <p>Full-service e-learning videos and animation, from script and design through final delivery.</p>
+      </div>
+      <!-- Page built, not linked yet: voice-over.html -->
+      <div class="work-card static">
         <i class="fas fa-microphone"></i>
         <h3>Voice-Over</h3>
         <p>Professional voice talent and voice-over production, in-house.</p>
-        <span class="arrow">View Work →</span>
-      </a>
+      </div>
     </div>
   </div>
 </section>
@@ -72,16 +83,14 @@
     <p class="about-intro">Mad Tabby Films is a Nashville-based production company built on the belief that every project — whether it's an indie horror film or a corporate training series — deserves a cinematic touch. We bring the storytelling instincts of narrative filmmaking to every frame.</p>
     <div class="bios">
       <div class="bio">
-        <!-- Replace with actual headshot -->
-        <div class="bio-photo">JE</div>
+        <img class="bio-photo" src="assets/team/jonathan-everett.jpg" alt="Jonathan Everett" width="1000" height="1000" loading="lazy">
         <h3>Jonathan Everett</h3>
         <span class="role">CEO & Creative Director</span>
         <p>Actor turned writer-director with over a decade in Nashville's film scene. Started in front of the camera before moving behind it, bringing a performer's instinct for story and character to every project. His work spans psychological thrillers, horror, comedy, and high-end corporate video — always with a cinematic edge. When he's not on set, he's probably writing his next script or figuring out how to light something dramatically.</p>
         <p class="bio-link"><a href="https://www.imdb.com/name/nm5342462/" target="_blank" rel="noopener">View IMDb profile →</a></p>
       </div>
       <div class="bio">
-        <!-- Replace with actual headshot -->
-        <div class="bio-photo">CH</div>
+        <img class="bio-photo" src="assets/team/courtney-holly.jpg" alt="Courtney Holly" width="1000" height="1000" loading="lazy">
         <h3>Courtney Holly</h3>
         <span class="role">COO & Executive Producer</span>
         <p>A professionally trained actress and accomplished voice artist, Courtney brings sharp production instincts and client-first thinking to every project. She manages operations, budgets, and client relationships — making sure the creative vision lands on time and on target. Her voice acting and audio production background gives Mad Tabby an edge in post-production quality that most small shops can't match.</p>
@@ -103,6 +112,8 @@
       <span class="service"><i class="fas fa-hashtag"></i>Social Media Content</span>
       <span class="service"><i class="fas fa-users"></i>Casting &amp; Talent Management</span>
       <span class="service"><i class="fas fa-microphone"></i>Voice-Over Production</span>
+      <span class="service"><i class="fas fa-graduation-cap"></i>E-Learning</span>
+      <span class="service"><i class="fas fa-shapes"></i>Animation</span>
     </div>
     <div class="callout">"Every project is different. We work with you to build a budget that fits your vision — no one-size-fits-all pricing."</div>
   </div>
